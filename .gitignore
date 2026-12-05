@@ -88,3 +88,4 @@ Thumbs.db
 
 # frame captures (PLAY_ARC_CAPTURE.cmd)
 capture-nuages*/
+/local-paths.cmd
